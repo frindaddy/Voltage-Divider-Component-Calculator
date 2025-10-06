@@ -23,4 +23,4 @@ Call `calculateVD.py` via the command line.
 
 `-r, --resistor-tolerance` {0.1,0.25,0.5,1,2,5,10} Resistor tolerance in percent (default: 1%)
 
-`-n, --num-results` Number of top results to display (default: 5)\
+`-n, --num-results` Number of top results to display (default: 5)
